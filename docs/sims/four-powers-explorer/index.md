@@ -1,7 +1,7 @@
 ---
 title: The Four Powers of Computational Thinking
 description: Click four colorful cards to explore decomposition, pattern recognition, abstraction and algorithm design, each with a school example and a Scratch example.
-image: /sims/four-powers-explorer/four-powers-explorer.png
+image: sims/four-powers-explorer/four-powers-explorer.png
 og:image: /sims/four-powers-explorer/four-powers-explorer.png
 twitter:image: /sims/four-powers-explorer/four-powers-explorer.png
 social:

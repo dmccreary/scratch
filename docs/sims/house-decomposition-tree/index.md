@@ -1,7 +1,7 @@
 ---
 title: Decomposing a House Drawing
 description: A clickable tree that breaks the job "draw a house" into smaller and smaller pieces until every piece is a single Scratch block.
-image: /sims/house-decomposition-tree/house-decomposition-tree.png
+image: sims/house-decomposition-tree/house-decomposition-tree.png
 og:image: /sims/house-decomposition-tree/house-decomposition-tree.png
 twitter:image: /sims/house-decomposition-tree/house-decomposition-tree.png
 social:

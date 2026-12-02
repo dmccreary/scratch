@@ -4,7 +4,7 @@ site_author: 'Dan McCreary'
 site_url: 'https://dmccreary.github.io/scratch/'
 repo_name: 'GitHub Repo'
 repo_url: 'https://github.com/dmccreary/scratch'
-edit_uri: 'blob/main/docs'
+edit_uri: 'blob/master/docs'
 
 nav:
   - Shared Mentor Resources: https://coderdojotc.github.io/CoderDojoTC/
@@ -60,8 +60,6 @@ nav:
     - Adding Your Own Function Blocks: legacy-content/06-functions.md
     - Functions with Parameters: legacy-content/07-functions-with-parameters.md
 
-  - Glossary: glossary.md
-  - FAQ: faq.md
   - Teachers Guide:
     - Overview: teachers-guide/index.md
     - Scratchblocks Notation: teachers-guide/scratchblocks.md
@@ -71,13 +69,12 @@ nav:
 
 theme:
   name: material
+  variant: classic
   logo: img/mascot/welcome.png
   favicon: img/favicon.png
   palette:
     primary: '#642580'
     accent: '#41BAC1'
-  feature:
-    tabs: true
   custom_dir: 'theme'
   include_sidebar: true
 markdown_extensions:
@@ -95,6 +92,9 @@ markdown_extensions:
       guess_lang: false
 plugins:
     - search
+
+hooks:
+    - hooks/mkdocs_serve_warning.py
 
 extra_css:
   - css/extra.css

@@ -59,9 +59,10 @@ Open your browser to `http://localhost:8000`.
 
 ### Deploy to GitHub Pages
 
-```bash
-mkdocs gh-deploy
-```
+This site is built and deployed with
+[Zensical](https://github.com/zensical/zensical) via GitHub Actions
+(`.github/workflows/docs.yml`) on every push to `master`. There is no manual
+deploy step — `mkdocs gh-deploy` is no longer used.
 
 ## Repository Structure
 

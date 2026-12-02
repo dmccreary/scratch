@@ -1,7 +1,7 @@
 ---
 title: Step-by-Step Trace Walker
 description: Run a short list of turtle instructions one line at a time and predict whether each line changes the position or the heading.
-image: /sims/trace-walker/trace-walker.png
+image: sims/trace-walker/trace-walker.png
 og:image: /sims/trace-walker/trace-walker.png
 twitter:image: /sims/trace-walker/trace-walker.png
 social:

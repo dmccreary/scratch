@@ -147,7 +147,7 @@ the canonical shared canvas.
 ## Why This Mascot
 
 Cody already existed in this book before the mascot was drawn: the very first
-lab, [Draw A Square](../../intro/03-first-square.md), introduces "Cody our
+lab, [Draw A Square](../../legacy-content/03-first-square.md), introduces "Cody our
 CoderDojo turtle" as the sprite the student commands. Making that same turtle the
 book's pedagogical agent means the character the student *talks about* and the
 character that *talks to the student* are one and the same. The species is also

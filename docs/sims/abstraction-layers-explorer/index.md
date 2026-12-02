@@ -1,7 +1,7 @@
 ---
 title: Abstraction Layers Explorer
 description: Slide the detail level to open up one named block and see the hidden steps underneath, then hide them again.
-image: /sims/abstraction-layers-explorer/abstraction-layers-explorer.png
+image: sims/abstraction-layers-explorer/abstraction-layers-explorer.png
 og:image: /sims/abstraction-layers-explorer/abstraction-layers-explorer.png
 twitter:image: /sims/abstraction-layers-explorer/abstraction-layers-explorer.png
 social:

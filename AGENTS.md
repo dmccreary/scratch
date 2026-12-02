@@ -31,8 +31,21 @@ update the character sheet in the same commit.
 
 ## Building
 
+This book builds with both MkDocs and [Zensical](https://github.com/zensical/zensical),
+the Rust-based successor to MkDocs from the Material for MkDocs team. Zensical
+is the one that actually deploys the live site.
+
 ```bash
-mkdocs serve
+mkdocs build --strict   # authoritative check: catches nav/link breaks
+zensical build           # the faster builder, used for local iteration and CI
 ```
 
-The site is published with `mkdocs gh-deploy --force`.
+**Never start or kill `mkdocs serve` or `zensical serve`** — the author runs
+whichever one in their own terminal so they can watch the console for rebuild
+errors. If you run `mkdocs serve` anyway, `hooks/mkdocs_serve_warning.py`
+prints a warning that relative `<iframe src>` MicroSim embeds won't render
+correctly there; use `zensical serve` instead.
+
+The site is published automatically by GitHub Actions
+(`.github/workflows/docs.yml`) on every push to `master`, running
+`zensical build --clean`. `mkdocs gh-deploy` is no longer used.

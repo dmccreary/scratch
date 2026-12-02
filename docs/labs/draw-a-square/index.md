@@ -24,7 +24,7 @@
 
 You need to know how to drag a block from the palette and snap it under another
 block. If you have not done that yet, work through
-[Getting Started](../../intro/01-getting-started.md) first.
+[Getting Started](../../legacy-content/01-getting-started.md) first.
 
 ## The Starter Program
 
@@ -146,7 +146,7 @@ Try these one at a time, and click the green flag after each change:
     Look at how much dragging that took — twelve blocks to say the same thing
     four times over. Next I will show you the `repeat` block, which draws this
     exact square with three blocks instead of twelve. See
-    [Loops](../../intro/05-loops.md).
+    [Loops](../../legacy-content/05-loops.md).
 
 ## Blocks Used in This Lab
 

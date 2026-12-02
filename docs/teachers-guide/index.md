@@ -1,7 +1,7 @@
 # Teachers Guide
 
 This guide is for the mentors and teachers running a Scratch session, not for the
-students. The student-facing material is in the [Intro](../intro/01-getting-started.md)
+students. The student-facing material is in the [Intro](../legacy-content/01-getting-started.md)
 labs. This page covers how to run the session around those labs: what to set up
 beforehand, how long each lab takes, where students reliably get stuck, and how to
 tell when a student is ready to move on to Python.
@@ -25,7 +25,7 @@ graphics. We are building the mental model first and the typing second.
    about 30 minutes and you will discover the small UI details students ask about.
 2. Know where the "Add Extension" button is (bottom-left corner of the editor). The
    Pen extension is not loaded by default and nearly every lab needs it. See
-   [Adding the Pen Extension](../intro/02-list-of-blocks-used-in-intro.md).
+   [Adding the Pen Extension](../legacy-content/02-list-of-blocks-used-in-intro.md).
 3. Learn the block colors. Motion is blue, Events is yellow-brown, Control is
    orange-gold, Variables is orange, Pen is blue-green, Operators is green. When a
    student is hunting for a block, the fastest hint you can give is the color of the
@@ -76,13 +76,13 @@ a win if they first felt the pain of copying four blocks by hand.
 
 | # | Lab | Concept introduced | Typical time |
 |---|-----|--------------------|--------------|
-| 1 | [Getting Started](../intro/01-getting-started.md) | The editor, the green flag, events | 10 min |
-| 2 | [Adding the Pen Extension](../intro/02-list-of-blocks-used-in-intro.md) | Extensions, pen down, pen color and size | 10 min |
-| 3 | [Drawing a Square](../intro/03-first-square.md) | Sequence, angles, 360 / 4 = 90 | 15 min |
-| 4 | [Variables](../intro/04-variables-square.md) | Naming a value, changing it in one place | 15 min |
-| 5 | [Loops](../intro/05-loops.md) | Repetition, loop count | 15 min |
-| 6 | [Functions](../intro/06-functions.md) | Naming a block of code, calling it | 15 min |
-| 7 | [Functions With Parameters](../intro/07-functions-with-parameters.md) | Passing a value in, reuse at different sizes | 20 min |
+| 1 | [Getting Started](../legacy-content/01-getting-started.md) | The editor, the green flag, events | 10 min |
+| 2 | [Adding the Pen Extension](../legacy-content/02-list-of-blocks-used-in-intro.md) | Extensions, pen down, pen color and size | 10 min |
+| 3 | [Drawing a Square](../legacy-content/03-first-square.md) | Sequence, angles, 360 / 4 = 90 | 15 min |
+| 4 | [Variables](../legacy-content/04-variables-square.md) | Naming a value, changing it in one place | 15 min |
+| 5 | [Loops](../legacy-content/05-loops.md) | Repetition, loop count | 15 min |
+| 6 | [Functions](../legacy-content/06-functions.md) | Naming a block of code, calling it | 15 min |
+| 7 | [Functions With Parameters](../legacy-content/07-functions-with-parameters.md) | Passing a value in, reuse at different sizes | 20 min |
 
 A first-time student usually reaches lab 4 or 5 in a single session. That is a good
 session. Getting to lab 7 in one sitting is uncommon and not a goal.

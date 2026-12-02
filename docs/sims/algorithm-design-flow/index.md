@@ -1,7 +1,7 @@
 ---
 title: Algorithm Design Flowchart
 description: A clickable flowchart of the five moves of algorithm design, with each move explained using the square-drawing example.
-image: /sims/algorithm-design-flow/algorithm-design-flow.png
+image: sims/algorithm-design-flow/algorithm-design-flow.png
 og:image: /sims/algorithm-design-flow/algorithm-design-flow.png
 twitter:image: /sims/algorithm-design-flow/algorithm-design-flow.png
 social:
